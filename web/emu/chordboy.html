@@ -1,0 +1,27 @@
+<!doctype html>
+<!-- SPDX-License-Identifier: GPL-3.0-only; Copyright (C) 2026 ChordBoy contributors -->
+<meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Kidboy emulator</title>
+<style>body{background:#111;color:#eee;font:16px system-ui;max-width:850px;margin:40px auto;padding:20px}canvas{width:360px;image-rendering:pixelated;border:1px solid #666}button{font:inherit;margin:4px;padding:8px;background:#292929;color:white;border:1px solid #777;border-radius:4px}button:active{background:#665a20}section{margin:20px 0}small{color:#bbb}</style>
+<h1>Kidboy emulator</h1><p>Development harness · same app, DSP and kid voices as the device</p>
+<canvas width="240" height="240" aria-label="FM-1 screen"></canvas>
+<section><button id="audio">Enable sound</button><button id="png">Save screen PNG</button><span id="status">Loading…</span></section>
+<section id="buttons"></section><section id="encoders"></section><section id="pads"></section>
+<small>Hold a key or panel button with the pointer. PRESETS picks the card (SONGS, LETTERS, NUMBERS, PIANO), SELECT the sound, K1 the song speed; the twelve buttons are drums and OCT− / OCT+ stop everything. MIDI is available through the test API. Device update hardware is outside the emulator.</small>
+<script type="module">
+const {instance}=await WebAssembly.instantiate(await (await fetch('felucca.wasm')).arrayBuffer(),{});
+const ex=instance.exports;ex._initialize();window.kidboy=ex;
+try{const v=new Uint8Array(await (await fetch('speech.cbsp')).arrayBuffer());new Uint8Array(ex.memory.buffer,ex.web_speech_buffer(),0x1A000).fill(255).set(v);ex.web_speech_bind();}catch(e){}
+ex.web_boot();
+const canvas=document.querySelector('canvas'),ctx=canvas.getContext('2d');
+let buttons=0,keys=0,audio;
+function draw(){const p=new Uint8Array(ex.memory.buffer,ex.web_screen(),240*240*2),im=ctx.createImageData(240,240);for(let i=0;i<240*240;i++){const v=p[2*i]*256+p[2*i+1];im.data.set([(v>>11)*255/31,((v>>5)&63)*255/63,(v&31)*255/31,255],4*i);}ctx.putImageData(im,0,0);}
+function hold(el,on,off){el.onpointerdown=e=>{el.setPointerCapture(e.pointerId);on();};el.onpointerup=off;el.onpointercancel=off;el.onlostpointercapture=off;}
+const labels=['FX','SEL','ENV','LFO','EDIT','GLO','HOME','SAVE','ARP','SEQ','PLAY','REC','OCT−','OCT+'];
+labels.forEach((label,i)=>{const b=document.createElement('button');b.textContent=label;hold(b,()=>{buttons|=1<<i;ex.web_buttons(buttons);},()=>{buttons&=~(1<<i);ex.web_buttons(buttons);});document.querySelector('#buttons').append(b);});
+['SELECT','ALGORITHM','PRESETS','K1','K2','K3','K4'].forEach((name,role)=>{const span=document.createElement('span');for(const [label,d] of [[name+' −',-1],['+',1]]){const b=document.createElement('button');b.textContent=label;b.onclick=()=>ex.web_enc(role,d);span.append(b);}document.querySelector('#encoders').append(span);});
+for(let i=0;i<27;i++){const b=document.createElement('button');b.textContent=53+i;hold(b,()=>{keys|=1<<i;ex.web_keys(keys);},()=>{keys&=~(1<<i);ex.web_keys(keys);});document.querySelector('#pads').append(b);}
+document.querySelector('#png').onclick=()=>{const a=document.createElement('a');a.href=canvas.toDataURL('image/png');a.download='kidboy-screen.png';a.click();};
+document.querySelector('#audio').onclick=async()=>{if(audio){await audio.resume();return;}audio=new AudioContext({sampleRate:44100});const node=audio.createScriptProcessor(1024,0,2);node.onaudioprocess=e=>{ex.web_render(1024);for(let c=0;c<2;c++)e.outputBuffer.getChannelData(c).set(new Float32Array(ex.memory.buffer,c?ex.web_out_r():ex.web_out_l(),1024));draw();};node.connect(audio.destination);document.querySelector('#status').textContent='Sound enabled';};
+setInterval(()=>{if(!audio){ex.web_render(735);draw();}},1000/60);
+document.querySelector('#status').textContent='Ready';draw();
+</script>

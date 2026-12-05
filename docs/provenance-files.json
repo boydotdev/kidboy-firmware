@@ -1,0 +1,213 @@
+{
+  "source_ref": "46023179cb1d8666aa5412c84ec3d1aeb2dbf2ce",
+  "fork_point": "aa5875af20e3046ee161f988c5d91d3ae66d0c74",
+  "files": [
+    {
+      "path": "art/prompts/todo-boy-concept.txt",
+      "sha256": "095a81801164c01fefa07b05000b8050a76d3c629466db4733d347dae8e11c05",
+      "introduced": "6cc253df1727e2537810c3492f7c0071c0d18d35",
+      "commits": [
+        "6cc253df1727e2537810c3492f7c0071c0d18d35"
+      ],
+      "blame_commits": [
+        "6cc253df1727e2537810c3492f7c0071c0d18d35"
+      ],
+      "absent_at_fork": true
+    },
+    {
+      "path": "art/raw/reduced.txt",
+      "sha256": "79008bba34faadeb96397fd0d7a8c5c278db8c436e40e4a6f1c64e0e2c978940",
+      "introduced": "6cc253df1727e2537810c3492f7c0071c0d18d35",
+      "commits": [
+        "6cc253df1727e2537810c3492f7c0071c0d18d35"
+      ],
+      "blame_commits": [
+        "6cc253df1727e2537810c3492f7c0071c0d18d35"
+      ],
+      "absent_at_fork": true
+    },
+    {
+      "path": "art/raw/reduction-preview.png",
+      "sha256": "1b0386520266f27263800bf804605a5f509f6a1f41af2df48c35b033a1b4c17d",
+      "introduced": "6cc253df1727e2537810c3492f7c0071c0d18d35",
+      "commits": [
+        "6cc253df1727e2537810c3492f7c0071c0d18d35"
+      ],
+      "absent_at_fork": true,
+      "review": "Opened image; own Todo Boy concept/reduction, no firmware/code content."
+    },
+    {
+      "path": "art/raw/todo-boy-concept.png",
+      "sha256": "da4a76effe5358b41e1055c060e784ff84c1ff2b09f67ccd0ab35df980cd7631",
+      "introduced": "6cc253df1727e2537810c3492f7c0071c0d18d35",
+      "commits": [
+        "6cc253df1727e2537810c3492f7c0071c0d18d35"
+      ],
+      "absent_at_fork": true,
+      "review": "Opened image; own Todo Boy concept/reduction, no firmware/code content."
+    },
+    {
+      "path": "assets/chordboy/README.md",
+      "sha256": "e232e72aadffe4a4631edb936de200d1f9f747c5844c112f4c14ecdad6610ee4",
+      "introduced": "6cc253df1727e2537810c3492f7c0071c0d18d35",
+      "commits": [
+        "7da8fe88976f2accf4eb19e4bb20ad319ab3325c",
+        "0ced5d631f2eec1e01b682775abc116f3e3e6fe0",
+        "6cc253df1727e2537810c3492f7c0071c0d18d35"
+      ],
+      "blame_commits": [
+        "6cc253df1727e2537810c3492f7c0071c0d18d35",
+        "7da8fe88976f2accf4eb19e4bb20ad319ab3325c"
+      ],
+      "absent_at_fork": true
+    },
+    {
+      "path": "assets/chordboy/blink.txt",
+      "sha256": "53b03d235d6a0f9c724b5a9db42a5b28233a8a490c390693a015d7e34a7e52fb",
+      "introduced": "6cc253df1727e2537810c3492f7c0071c0d18d35",
+      "commits": [
+        "7da8fe88976f2accf4eb19e4bb20ad319ab3325c",
+        "0ced5d631f2eec1e01b682775abc116f3e3e6fe0",
+        "6cc253df1727e2537810c3492f7c0071c0d18d35"
+      ],
+      "blame_commits": [
+        "7da8fe88976f2accf4eb19e4bb20ad319ab3325c"
+      ],
+      "absent_at_fork": true
+    },
+    {
+      "path": "assets/chordboy/bob.txt",
+      "sha256": "9fac531ac25fe1b2a668fd26abe9f45a2371cbf66f32ac6a281b8a5be7046171",
+      "introduced": "6cc253df1727e2537810c3492f7c0071c0d18d35",
+      "commits": [
+        "7da8fe88976f2accf4eb19e4bb20ad319ab3325c",
+        "0ced5d631f2eec1e01b682775abc116f3e3e6fe0",
+        "6cc253df1727e2537810c3492f7c0071c0d18d35"
+      ],
+      "blame_commits": [
+        "7da8fe88976f2accf4eb19e4bb20ad319ab3325c"
+      ],
+      "absent_at_fork": true
+    },
+    {
+      "path": "assets/chordboy/font.json",
+      "sha256": "79e0a68a583145c59d583138fb5fc1821a0cbec4131128203fa78fdbaa7e3d5d",
+      "introduced": "6cc253df1727e2537810c3492f7c0071c0d18d35",
+      "commits": [
+        "c9466a08551f024d9fa717883bca323d82e0c420",
+        "e52cc602e0b97c60483832597d687c69d7e13e31",
+        "6cc253df1727e2537810c3492f7c0071c0d18d35"
+      ],
+      "blame_commits": [
+        "6cc253df1727e2537810c3492f7c0071c0d18d35",
+        "c9466a08551f024d9fa717883bca323d82e0c420",
+        "e52cc602e0b97c60483832597d687c69d7e13e31"
+      ],
+      "absent_at_fork": true
+    },
+    {
+      "path": "assets/chordboy/idle.txt",
+      "sha256": "b42a289cbdcfca0aea6f180a111abf247ab91b0befb4767e77c0bde99fb0d963",
+      "introduced": "6cc253df1727e2537810c3492f7c0071c0d18d35",
+      "commits": [
+        "7da8fe88976f2accf4eb19e4bb20ad319ab3325c",
+        "0ced5d631f2eec1e01b682775abc116f3e3e6fe0",
+        "6cc253df1727e2537810c3492f7c0071c0d18d35"
+      ],
+      "blame_commits": [
+        "7da8fe88976f2accf4eb19e4bb20ad319ab3325c"
+      ],
+      "absent_at_fork": true
+    },
+    {
+      "path": "assets/chordboy/play.txt",
+      "sha256": "d9c01d36db7417c2cbf72e1f4b5ad17df33d79b2c34d6bb552ece9f4fba2f1fe",
+      "introduced": "6cc253df1727e2537810c3492f7c0071c0d18d35",
+      "commits": [
+        "7da8fe88976f2accf4eb19e4bb20ad319ab3325c",
+        "0ced5d631f2eec1e01b682775abc116f3e3e6fe0",
+        "6cc253df1727e2537810c3492f7c0071c0d18d35"
+      ],
+      "blame_commits": [
+        "7da8fe88976f2accf4eb19e4bb20ad319ab3325c"
+      ],
+      "absent_at_fork": true
+    },
+    {
+      "path": "assets/chordboy/splash-logo.json",
+      "sha256": "10f3f1bf9c70aa4aa813ec690d5ee708532c97082d35e9589a535e2a3f3e3516",
+      "introduced": "7da8fe88976f2accf4eb19e4bb20ad319ab3325c",
+      "commits": [
+        "7da8fe88976f2accf4eb19e4bb20ad319ab3325c"
+      ],
+      "blame_commits": [
+        "7da8fe88976f2accf4eb19e4bb20ad319ab3325c"
+      ],
+      "absent_at_fork": true
+    },
+    {
+      "path": "assets/chordboy/splash-player.txt",
+      "sha256": "1f2dda0b10ac09a6d08b47c7fbec95c883efcb301d6f09c785c78f9347eea9fd",
+      "introduced": "7da8fe88976f2accf4eb19e4bb20ad319ab3325c",
+      "commits": [
+        "7da8fe88976f2accf4eb19e4bb20ad319ab3325c"
+      ],
+      "blame_commits": [
+        "7da8fe88976f2accf4eb19e4bb20ad319ab3325c"
+      ],
+      "absent_at_fork": true
+    },
+    {
+      "path": "tests/chordboy_goldens.h",
+      "sha256": "3e7ec90c182d5c5cede6171ede0fcf9d559f8d397358ef2e23d8c3098cdc2f6c",
+      "introduced": "ee5032a4ba2447dfe4522b01cfc39123004b0196",
+      "commits": [
+        "ee5032a4ba2447dfe4522b01cfc39123004b0196"
+      ],
+      "blame_commits": [
+        "ee5032a4ba2447dfe4522b01cfc39123004b0196"
+      ],
+      "absent_at_fork": true
+    },
+    {
+      "path": "tests/gen_chordboy_goldens.ts",
+      "sha256": "414de9af4d4628cf07c5c87bd3024b3671ac4e9014c0e5db9bc1ac31f687d35d",
+      "introduced": "ee5032a4ba2447dfe4522b01cfc39123004b0196",
+      "commits": [
+        "ee5032a4ba2447dfe4522b01cfc39123004b0196"
+      ],
+      "blame_commits": [
+        "ee5032a4ba2447dfe4522b01cfc39123004b0196"
+      ],
+      "absent_at_fork": true
+    },
+    {
+      "path": "tools/chordboy_sheet.py",
+      "sha256": "ca0930f0cac6d08aa410dc51a8ffe6dbc232ef98c9e5b4208404675a1c7ea356",
+      "introduced": "1cf520a01c3e6b74dcc1f92b1203dc19021a85b6",
+      "commits": [
+        "1cf520a01c3e6b74dcc1f92b1203dc19021a85b6"
+      ],
+      "blame_commits": [
+        "1cf520a01c3e6b74dcc1f92b1203dc19021a85b6"
+      ],
+      "absent_at_fork": true
+    },
+    {
+      "path": "tools/pixelart.py",
+      "sha256": "5990aa38f124c204990eb6739c77ca8f93f6221d19b23226b60674c43e79f4f6",
+      "introduced": "6cc253df1727e2537810c3492f7c0071c0d18d35",
+      "commits": [
+        "e52cc602e0b97c60483832597d687c69d7e13e31",
+        "7da8fe88976f2accf4eb19e4bb20ad319ab3325c",
+        "6cc253df1727e2537810c3492f7c0071c0d18d35"
+      ],
+      "blame_commits": [
+        "6cc253df1727e2537810c3492f7c0071c0d18d35",
+        "7da8fe88976f2accf4eb19e4bb20ad319ab3325c",
+        "e52cc602e0b97c60483832597d687c69d7e13e31"
+      ],
+      "absent_at_fork": true
+    }
+  ]
+}

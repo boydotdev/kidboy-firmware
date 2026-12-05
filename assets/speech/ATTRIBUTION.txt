@@ -1,0 +1,26 @@
+Kid voices: elevenlabs.io — https://elevenlabs.io
+ElevenLabs free-plan output, generated 2026-09-30 for Will's non-commercial
+family game Little Racers / Learn with Cars. Non-commercial use with
+attribution; these recordings are not GPL-licensed. Retain this credit with
+any copy and in the Kid Mode About screen. Commercial use requires newly
+generated recordings under suitable terms.
+
+11–25 (task 2540, 2026-10-18): the same four voices, model and recipe,
+generated for Kidboy from Will's free-tier account; takes, requests and
+alignments in numbers/, mixed by tools/gen_speech_numbers.py into
+source/11.mp3 .. 25.mp3 and compiled into the app (kid_speech_numbers.h),
+with the same non-commercial/attribution terms.
+
+A–Z and 0–10: synthetic four-voice chorus, Jessica / Laura / Sarah / Liam,
+eleven_multilingual_v2. Cheer: original synthetic cheering effect,
+eleven_text_to_sound_v2. No recording of real children, cloned child voice,
+Halo sample, Disney/Pixar quote or buzzer is included.
+
+Sources: ~/code/little-racers/public/audio/*.mp3, copied byte-identically to
+source/; SHA-256 hashes in manifest.json. Original generation/processing
+provenance: that repository's ATTRIBUTION.md and audio-source/README.md.
+Source clips already normalized to -20 LUFS / -3 dBTP. gen_speech.py keeps
+that level, converts to mono 11025 Hz, trims silence (-38 dB relative to peak,
+8 ms pre-roll / 30 ms tail), and limits cheer to 1.6 seconds / 150 ms fade.
+IMA ADPCM is encoded by the unmodified Felucca tools/sampleio.py encoder.
+Generated .ima clips and speech.cbsp inherit the source reuse restrictions.

@@ -1,0 +1,614 @@
+[
+{
+"type": "note",
+"text": "Boot: KIDBOY splash, then the SONGS card splash (session defaults)."
+},
+{
+"type": "wait",
+"ms": 600
+},
+{
+"type": "snap",
+"name": "00-splash"
+},
+{
+"type": "wait",
+"ms": 2000
+},
+{
+"type": "snap",
+"name": "01-songs-card"
+},
+{
+"type": "expect",
+"probe": "kid_card",
+"value": 0
+},
+{
+"type": "record",
+"on": true
+},
+{
+"type": "note",
+"text": "Card picker: PRESETS turns through the four cards, then back to SONGS."
+},
+{
+"type": "enc",
+"role": 2,
+"delta": 1
+},
+{
+"type": "wait",
+"ms": 400
+},
+{
+"type": "snap",
+"name": "02-card-picker-1"
+},
+{
+"type": "expect",
+"probe": "kid_card",
+"value": 1
+},
+{
+"type": "enc",
+"role": 2,
+"delta": 1
+},
+{
+"type": "wait",
+"ms": 400
+},
+{
+"type": "snap",
+"name": "02-card-picker-2"
+},
+{
+"type": "expect",
+"probe": "kid_card",
+"value": 2
+},
+{
+"type": "enc",
+"role": 2,
+"delta": 1
+},
+{
+"type": "wait",
+"ms": 400
+},
+{
+"type": "snap",
+"name": "02-card-picker-3"
+},
+{
+"type": "expect",
+"probe": "kid_card",
+"value": 3
+},
+{
+"type": "enc",
+"role": 2,
+"delta": 1
+},
+{
+"type": "wait",
+"ms": 1300
+},
+{
+"type": "expect",
+"probe": "kid_card",
+"value": 0
+},
+{
+"type": "note",
+"text": "A song: key 0 = TWINKLE TWINKLE."
+},
+{
+"type": "keys",
+"mask": 1
+},
+{
+"type": "wait",
+"ms": 40
+},
+{
+"type": "keys",
+"mask": 0
+},
+{
+"type": "wait",
+"ms": 2600
+},
+{
+"type": "expect",
+"probe": "kid_song",
+"value": 0
+},
+{
+"type": "snap",
+"name": "03-song"
+},
+{
+"type": "note",
+"text": "Drums over the song: kick / hat / snare / hat, then a clap and crash."
+},
+{
+"type": "buttons",
+"mask": 64
+},
+{
+"type": "wait",
+"ms": 30
+},
+{
+"type": "buttons",
+"mask": 0
+},
+{
+"type": "wait",
+"ms": 250
+},
+{
+"type": "buttons",
+"mask": 256
+},
+{
+"type": "wait",
+"ms": 30
+},
+{
+"type": "buttons",
+"mask": 0
+},
+{
+"type": "wait",
+"ms": 250
+},
+{
+"type": "buttons",
+"mask": 128
+},
+{
+"type": "wait",
+"ms": 30
+},
+{
+"type": "buttons",
+"mask": 0
+},
+{
+"type": "wait",
+"ms": 250
+},
+{
+"type": "buttons",
+"mask": 256
+},
+{
+"type": "wait",
+"ms": 30
+},
+{
+"type": "buttons",
+"mask": 0
+},
+{
+"type": "wait",
+"ms": 250
+},
+{
+"type": "buttons",
+"mask": 64
+},
+{
+"type": "wait",
+"ms": 30
+},
+{
+"type": "buttons",
+"mask": 0
+},
+{
+"type": "wait",
+"ms": 250
+},
+{
+"type": "buttons",
+"mask": 256
+},
+{
+"type": "wait",
+"ms": 30
+},
+{
+"type": "buttons",
+"mask": 0
+},
+{
+"type": "wait",
+"ms": 250
+},
+{
+"type": "buttons",
+"mask": 128
+},
+{
+"type": "wait",
+"ms": 30
+},
+{
+"type": "buttons",
+"mask": 0
+},
+{
+"type": "wait",
+"ms": 250
+},
+{
+"type": "buttons",
+"mask": 256
+},
+{
+"type": "wait",
+"ms": 30
+},
+{
+"type": "buttons",
+"mask": 0
+},
+{
+"type": "wait",
+"ms": 250
+},
+{
+"type": "expect",
+"probe": "drums_active",
+"value": 1
+},
+{
+"type": "buttons",
+"mask": 1024
+},
+{
+"type": "wait",
+"ms": 30
+},
+{
+"type": "buttons",
+"mask": 0
+},
+{
+"type": "wait",
+"ms": 220
+},
+{
+"type": "buttons",
+"mask": 2048
+},
+{
+"type": "wait",
+"ms": 30
+},
+{
+"type": "buttons",
+"mask": 0
+},
+{
+"type": "wait",
+"ms": 400
+},
+{
+"type": "snap",
+"name": "04-drums"
+},
+{
+"type": "expect",
+"probe": "kid_song",
+"value": 0,
+"note": "the song keeps playing under the drums"
+},
+{
+"type": "note",
+"text": "Letter Q: LETTERS card, key 16."
+},
+{
+"type": "enc",
+"role": 2,
+"delta": 1
+},
+{
+"type": "wait",
+"ms": 1300
+},
+{
+"type": "expect",
+"probe": "kid_card",
+"value": 1
+},
+{
+"type": "expect",
+"probe": "kid_song",
+"value": 255,
+"note": "a card change stops the song"
+},
+{
+"type": "keys",
+"mask": 65536
+},
+{
+"type": "wait",
+"ms": 40
+},
+{
+"type": "keys",
+"mask": 0
+},
+{
+"type": "wait",
+"ms": 30
+},
+{
+"type": "expect",
+"probe": "kid_glyph",
+"value": 81
+},
+{
+"type": "expect",
+"probe": "kid_speech",
+"value": 1
+},
+{
+"type": "wait",
+"ms": 700
+},
+{
+"type": "snap",
+"name": "05-letter-q"
+},
+{
+"type": "note",
+"text": "Number 7: NUMBERS card, key 7, the dots count up."
+},
+{
+"type": "enc",
+"role": 2,
+"delta": 1
+},
+{
+"type": "wait",
+"ms": 1300
+},
+{
+"type": "expect",
+"probe": "kid_card",
+"value": 2
+},
+{
+"type": "keys",
+"mask": 128
+},
+{
+"type": "wait",
+"ms": 40
+},
+{
+"type": "keys",
+"mask": 0
+},
+{
+"type": "wait",
+"ms": 1700
+},
+{
+"type": "expect",
+"probe": "kid_glyph",
+"value": 55
+},
+{
+"type": "snap",
+"name": "06-number-7"
+},
+{
+"type": "note",
+"text": "Piano: PIANO card, C E G C held, then a melody."
+},
+{
+"type": "enc",
+"role": 2,
+"delta": 1
+},
+{
+"type": "wait",
+"ms": 1300
+},
+{
+"type": "expect",
+"probe": "kid_card",
+"value": 3
+},
+{
+"type": "keys",
+"mask": 128
+},
+{
+"type": "wait",
+"ms": 250
+},
+{
+"type": "keys",
+"mask": 2176
+},
+{
+"type": "wait",
+"ms": 250
+},
+{
+"type": "keys",
+"mask": 18560
+},
+{
+"type": "wait",
+"ms": 250
+},
+{
+"type": "keys",
+"mask": 542848
+},
+{
+"type": "wait",
+"ms": 250
+},
+{
+"type": "snap",
+"name": "07-piano"
+},
+{
+"type": "wait",
+"ms": 600
+},
+{
+"type": "keys",
+"mask": 0
+},
+{
+"type": "wait",
+"ms": 300
+},
+{
+"type": "keys",
+"mask": 128
+},
+{
+"type": "wait",
+"ms": 180
+},
+{
+"type": "keys",
+"mask": 0
+},
+{
+"type": "wait",
+"ms": 40
+},
+{
+"type": "keys",
+"mask": 512
+},
+{
+"type": "wait",
+"ms": 180
+},
+{
+"type": "keys",
+"mask": 0
+},
+{
+"type": "wait",
+"ms": 40
+},
+{
+"type": "keys",
+"mask": 2048
+},
+{
+"type": "wait",
+"ms": 180
+},
+{
+"type": "keys",
+"mask": 0
+},
+{
+"type": "wait",
+"ms": 40
+},
+{
+"type": "keys",
+"mask": 4096
+},
+{
+"type": "wait",
+"ms": 180
+},
+{
+"type": "keys",
+"mask": 0
+},
+{
+"type": "wait",
+"ms": 40
+},
+{
+"type": "keys",
+"mask": 16384
+},
+{
+"type": "wait",
+"ms": 180
+},
+{
+"type": "keys",
+"mask": 0
+},
+{
+"type": "wait",
+"ms": 40
+},
+{
+"type": "keys",
+"mask": 65536
+},
+{
+"type": "wait",
+"ms": 180
+},
+{
+"type": "keys",
+"mask": 0
+},
+{
+"type": "wait",
+"ms": 40
+},
+{
+"type": "keys",
+"mask": 262144
+},
+{
+"type": "wait",
+"ms": 180
+},
+{
+"type": "keys",
+"mask": 0
+},
+{
+"type": "wait",
+"ms": 40
+},
+{
+"type": "keys",
+"mask": 524288
+},
+{
+"type": "wait",
+"ms": 180
+},
+{
+"type": "keys",
+"mask": 0
+},
+{
+"type": "wait",
+"ms": 40
+},
+{
+"type": "wait",
+"ms": 1200
+},
+{
+"type": "record",
+"on": false
+}
+]
